@@ -5,10 +5,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contact - Myr-Studio</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="description"
+        content="Get in touch with Myr-Studio in Rome for customer care, press inquiries, and private atelier visits.">
+    <meta name="theme-color" content="#111111">
+    <link rel="canonical" href="https://andreasurdo.github.io/Myr-Studio/contact.html">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contact | Myr-Studio">
+    <meta property="og:description"
+        content="Customer care, press &amp; media inquiries, and visit information for Myr-Studio in Rome.">
+    <meta property="og:url" content="https://andreasurdo.github.io/Myr-Studio/contact.html">
+    <meta property="og:image" content="https://andreasurdo.github.io/Myr-Studio/assets/hero.jpg">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <noscript>
+        <style>
+            .load-item, .reveal-on-scroll, .scrub-slide-up {
+                opacity: 1 !important;
+                transform: none !important;
+            }
+        </style>
+    </noscript>
 </head>
 
 <body class="is-loading dark-theme">
@@ -19,17 +39,14 @@
 
         <div class="header-right load-item">
             <div class="menu-container">
-                <div class="menu-trigger" id="menu-trigger">
-                    <span class="line line-1"></span>
-                    <span class="line line-2"></span>
-                </div>
+                <button type="button" class="menu-trigger" id="menu-trigger" aria-label="Open menu"
+                    aria-expanded="false" aria-controls="menu-dropdown">
+                    <span class="line line-1" aria-hidden="true"></span>
+                    <span class="line line-2" aria-hidden="true"></span>
+                </button>
 
                 <!-- Menu Popover -->
-                <nav class="menu-dropdown" id="menu-dropdown">
-                    <div class="menu-close-btn" id="menu-close-btn">
-                        <span class="close-line"></span>
-                        <span class="close-line"></span>
-                    </div>
+                <nav class="menu-dropdown" id="menu-dropdown" aria-label="Primary navigation" aria-hidden="true">
                     <ul class="nav-links">
                         <li><a href="index.html" class="menu-link">Home</a></li>
                         <li><a href="index.html#work" class="menu-link">Work</a></li>
@@ -48,48 +65,47 @@
     <main class="page-content center-layout">
         <h1 class="page-title reveal-on-scroll">Contact</h1>
 
-        <div class="contact-info reveal-on-scroll" style="transition-delay: 0.1s;">
+        <div class="contact-info reveal-on-scroll delay-1">
             <div class="info-block">
                 <h3>Customer Care</h3>
                 <a href="mailto:hello@myr-studio.com" class="contact-link">hello@myr-studio.com</a>
             </div>
 
             <div class="info-block">
-                <h3>Press & Media</h3>
+                <h3>Press &amp; Media</h3>
                 <a href="mailto:press@myr-studio.com" class="contact-link">press@myr-studio.com</a>
             </div>
 
             <div class="info-block">
                 <h3>Follow</h3>
                 <div class="social-links">
-                    <a href="#" class="contact-link">Instagram</a>
-                    <a href="#" class="contact-link">LinkedIn</a>
+                    <a href="https://instagram.com" class="contact-link" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://linkedin.com" class="contact-link" rel="noopener noreferrer">LinkedIn</a>
                 </div>
             </div>
         </div>
 
         <!-- Google Maps Embed - Rome -->
-        <div class="map-container reveal-on-scroll" style="transition-delay: 0.2s;">
-            <h3
-                style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 1px; color: #666; margin-bottom: 20px;">
-                Visit Us</h3>
+        <div class="map-container reveal-on-scroll delay-2" data-lenis-prevent>
+            <h3 class="map-heading">Visit Us</h3>
             <iframe
+                title="Myr-Studio Atelier location — Via del Corso, Rome, Italy"
+                class="map-iframe"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2969.656656178706!2d12.479055876511697!3d41.89428076951682!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132f61b6532013ad%3A0x28f1c82e908503c4!2sVia%20del%20Corso%2C%20Rome%2C%20Metropolitan%20City%20of%20Rome%20Capital%2C%20Italy!5e0!3m2!1sen!2sus!4v1702658829123!5m2!1sen!2sus"
                 width="100%" height="400"
-                style="border:0; border-radius: 8px; filter: grayscale(100%) invert(92%) contrast(83%);"
                 allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
             </iframe>
-            <p style="margin-top: 15px; color: #666; font-size: 0.9rem;">Via del Corso, 00186 Rome, Italy</p>
+            <p class="map-caption">Via del Corso, 00186 Rome, Italy</p>
         </div>
     </main>
 
     <!-- Footer -->
-    <footer class="minimal-footer"
-        style="padding: 40px; text-align: center; background: #111; color: #666; border-top: 1px solid #222;">
+    <footer class="minimal-footer minimal-footer--dark">
         <p>&copy; 2024 Myr-Studio. All rights reserved.</p>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="lenis.js" defer></script>
+    <script src="script.js" defer></script>
 </body>
 
 </html>
