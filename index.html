@@ -4,11 +4,53 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Myr-Studio | Conscious Handbags & Accessories</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Myr-Studio | Conscious Handbags &amp; Accessories</title>
+    <meta name="description"
+        content="Myr-Studio creates minimalist, vegetable-tanned leather handbags handcrafted in Rome with zero-waste principles and timeless Italian design.">
+    <meta name="theme-color" content="#000000">
+    <link rel="canonical" href="https://andreasurdo.github.io/Myr-Studio/">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Myr-Studio | Conscious Handbags &amp; Accessories">
+    <meta property="og:description"
+        content="Minimalist, vegetable-tanned leather handbags handcrafted in Rome with zero-waste principles.">
+    <meta property="og:url" content="https://andreasurdo.github.io/Myr-Studio/">
+    <meta property="og:image" content="https://andreasurdo.github.io/Myr-Studio/assets/hero.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Myr-Studio | Conscious Handbags &amp; Accessories">
+    <meta name="twitter:description"
+        content="Minimalist, vegetable-tanned leather handbags handcrafted in Rome with zero-waste principles.">
+    <meta name="twitter:image" content="https://andreasurdo.github.io/Myr-Studio/assets/hero.jpg">
+    <link rel="preload" as="image" href="assets/hero.webp" type="image/webp" fetchpriority="high">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <noscript>
+        <style>
+            .load-item, .title-letter, .menu-trigger, .reveal-on-scroll, .scrub-slide-up {
+                opacity: 1 !important;
+                transform: none !important;
+            }
+            .hero-curtain { display: none; }
+        </style>
+    </noscript>
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "name": "Myr-Studio",
+            "url": "https://andreasurdo.github.io/Myr-Studio/",
+            "email": "hello@myr-studio.com",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "Via del Corso",
+                "addressLocality": "Rome",
+                "postalCode": "00186",
+                "addressCountry": "IT"
+            }
+        }
+    </script>
 </head>
 
 <body class="is-loading">
@@ -19,17 +61,14 @@
 
         <div class="header-right load-item">
             <div class="menu-container">
-                <div class="menu-trigger" id="menu-trigger">
-                    <span class="line line-1"></span>
-                    <span class="line line-2"></span>
-                </div>
+                <button type="button" class="menu-trigger" id="menu-trigger" aria-label="Open menu"
+                    aria-expanded="false" aria-controls="menu-dropdown">
+                    <span class="line line-1" aria-hidden="true"></span>
+                    <span class="line line-2" aria-hidden="true"></span>
+                </button>
 
                 <!-- Menu Popover -->
-                <nav class="menu-dropdown" id="menu-dropdown">
-                    <div class="menu-close-btn" id="menu-close-btn">
-                        <span class="close-line"></span>
-                        <span class="close-line"></span>
-                    </div>
+                <nav class="menu-dropdown" id="menu-dropdown" aria-label="Primary navigation" aria-hidden="true">
                     <ul class="nav-links">
                         <li><a href="#home" class="menu-link">Home</a></li>
                         <li><a href="#work" class="menu-link">Work</a></li>
@@ -50,11 +89,14 @@
         <!-- Section 1: Home/Hero -->
         <section id="home" class="section hero-section" data-theme="dark">
             <div class="hero-bg-container load-item" style="transition-delay: 0.2s;">
-                <img src="assets/hero.png" alt="Myr-Studio Hero" class="hero-bg-img" id="hero-img">
+                <picture>
+                    <source srcset="assets/hero.webp" type="image/webp">
+                    <img src="assets/hero.jpg" alt="Myr-Studio black leather handbag" class="hero-bg-img" id="hero-img"
+                        width="1024" height="1024" fetchpriority="high" decoding="async">
+                </picture>
                 <div class="hero-overlay-gradient"></div>
-                <!-- Black curtain reveals -->
-                <div class="hero-curtain hero-curtain-left"></div>
-                <div class="hero-curtain hero-curtain-right"></div>
+                <div class="hero-curtain hero-curtain-left" aria-hidden="true"></div>
+                <div class="hero-curtain hero-curtain-right" aria-hidden="true"></div>
             </div>
             <div class="content-wrapper centered-hero">
                 <h1 class="hero-title load-item" style="transition-delay: 0.4s;">Myr-Studio</h1>
@@ -63,12 +105,11 @@
             </div>
         </section>
 
-        <!-- Section 2: Sticky Savoir-Faire (Updated Layout) -->
-        <!-- Section 2: Sticky Savoir-Faire (Updated Layout) -->
+        <!-- Section 2: Sticky Savoir-Faire -->
         <section id="savoir" class="section sticky-section" data-theme="dark">
             <div class="savoir-scroll-container" id="savoirScrollContainer">
                 <div class="sticky-wrapper">
-                    <canvas id="savoir-canvas" class="savoir-canvas"></canvas>
+                    <canvas id="savoir-canvas" class="savoir-canvas" aria-hidden="true"></canvas>
                     <div class="content-layer">
                         <h2 class="savoir-section-title">The<br>Craft</h2>
 
@@ -103,7 +144,11 @@
         <!-- Section 3: Heritage (Parallax) -->
         <section id="heritage" class="section heritage-section" data-theme="dark">
             <div class="heritage-bg-wrapper">
-                <img src="assets/bag-2.png" alt="Heritage Background" class="heritage-bg">
+                <picture>
+                    <source srcset="assets/bag-2.webp" type="image/webp">
+                    <img src="assets/bag-2.jpg" alt="" class="heritage-bg" width="1024" height="1024" loading="lazy"
+                        decoding="async" aria-hidden="true">
+                </picture>
             </div>
             <div class="heritage-content">
                 <h2 class="heritage-title scrub-slide-up">Our Heritage</h2>
@@ -117,7 +162,6 @@
         </section>
 
         <!-- Section 4: Work (Shop) -->
-        <!-- Section 4: Work (Shop) -->
         <section id="work" class="section work-section" data-theme="light">
             <div class="content-wrapper">
                 <div class="section-header">
@@ -128,10 +172,14 @@
 
                 <div class="glossy-product-grid">
                     <!-- Product 1 -->
-                    <div class="glossy-card reveal-on-scroll delay-2"
-                        onclick="window.location.href='product.html?id=1'">
+                    <article class="glossy-card reveal-on-scroll delay-2">
+                        <a href="product.html?id=1" class="glossy-card-link" aria-label="View Tan Crossbody"></a>
                         <div class="glossy-card-bg">
-                            <img src="assets/bag-1.png" alt="Tan Crossbody">
+                            <picture>
+                                <source srcset="assets/bag-1.webp" type="image/webp">
+                                <img src="assets/bag-1.jpg" alt="Tan Crossbody" width="1024" height="1024"
+                                    loading="lazy" decoding="async">
+                            </picture>
                         </div>
                         <div class="glossy-overlay">
                             <h3 class="glossy-card-name">Tan Crossbody</h3>
@@ -139,10 +187,9 @@
                             <span class="glossy-card-price">€ 850</span>
                         </div>
                         <div class="glossy-card-bottom">
-                            <button class="blob-btn"
-                                onclick="event.stopPropagation(); addToCartItem('1', 'Tan Crossbody', '€ 850.00', 'assets/bag-1.png')">
+                            <button type="button" class="blob-btn" data-add-to-cart="1">
                                 Add to Cart
-                                <span class="blob-btn__inner">
+                                <span class="blob-btn__inner" aria-hidden="true">
                                     <span class="blob-btn__blobs">
                                         <span class="blob-btn__blob"></span>
                                         <span class="blob-btn__blob"></span>
@@ -152,13 +199,17 @@
                                 </span>
                             </button>
                         </div>
-                    </div>
+                    </article>
 
                     <!-- Product 2 -->
-                    <div class="glossy-card reveal-on-scroll delay-3"
-                        onclick="window.location.href='product.html?id=2'">
+                    <article class="glossy-card reveal-on-scroll delay-3">
+                        <a href="product.html?id=2" class="glossy-card-link" aria-label="View White Clutch"></a>
                         <div class="glossy-card-bg">
-                            <img src="assets/bag-2.png" alt="White Clutch">
+                            <picture>
+                                <source srcset="assets/bag-2.webp" type="image/webp">
+                                <img src="assets/bag-2.jpg" alt="White Clutch" width="1024" height="1024"
+                                    loading="lazy" decoding="async">
+                            </picture>
                         </div>
                         <div class="glossy-overlay">
                             <h3 class="glossy-card-name">White Clutch</h3>
@@ -166,10 +217,9 @@
                             <span class="glossy-card-price">€ 620</span>
                         </div>
                         <div class="glossy-card-bottom">
-                            <button class="blob-btn"
-                                onclick="event.stopPropagation(); addToCartItem('2', 'White Clutch', '€ 620.00', 'assets/bag-2.png')">
+                            <button type="button" class="blob-btn" data-add-to-cart="2">
                                 Add to Cart
-                                <span class="blob-btn__inner">
+                                <span class="blob-btn__inner" aria-hidden="true">
                                     <span class="blob-btn__blobs">
                                         <span class="blob-btn__blob"></span>
                                         <span class="blob-btn__blob"></span>
@@ -179,26 +229,28 @@
                                 </span>
                             </button>
                         </div>
-                    </div>
+                    </article>
 
                     <!-- Product 3 - With Badge -->
-                    <div class="glossy-card reveal-on-scroll delay-2"
-                        onclick="window.location.href='product.html?id=3'">
+                    <article class="glossy-card reveal-on-scroll delay-2">
+                        <a href="product.html?id=3" class="glossy-card-link" aria-label="View Noir Collection"></a>
                         <div class="glossy-card-bg">
-                            <img src="assets/bag-3.png" alt="Noir Collection"
-                                onerror="this.src='//via.placeholder.com/600x800?text=Noir'">
+                            <picture>
+                                <source srcset="assets/bag-3.webp" type="image/webp">
+                                <img src="assets/bag-3.jpg" alt="Noir Collection" width="1024" height="1024"
+                                    loading="lazy" decoding="async">
+                            </picture>
                         </div>
                         <div class="glossy-overlay">
                             <h3 class="glossy-card-name">Noir Collection</h3>
                             <p class="glossy-card-desc">Maximum impact, zero noise</p>
                             <span class="glossy-card-price">€ 1,200</span>
                         </div>
-                        <span class="glossy-badge"><span>20%</span>OFF</span>
+                        <span class="glossy-badge" aria-label="20% off"><span>20%</span>OFF</span>
                         <div class="glossy-card-bottom">
-                            <button class="blob-btn"
-                                onclick="event.stopPropagation(); addToCartItem('3', 'Noir Collection', '€ 1,200.00', 'assets/bag-3.png')">
+                            <button type="button" class="blob-btn" data-add-to-cart="3">
                                 Add to Cart
-                                <span class="blob-btn__inner">
+                                <span class="blob-btn__inner" aria-hidden="true">
                                     <span class="blob-btn__blobs">
                                         <span class="blob-btn__blob"></span>
                                         <span class="blob-btn__blob"></span>
@@ -208,14 +260,17 @@
                                 </span>
                             </button>
                         </div>
-                    </div>
+                    </article>
 
                     <!-- Product 4 -->
-                    <div class="glossy-card reveal-on-scroll delay-3"
-                        onclick="window.location.href='product.html?id=4'">
+                    <article class="glossy-card reveal-on-scroll delay-3">
+                        <a href="product.html?id=4" class="glossy-card-link" aria-label="View Urban Utility"></a>
                         <div class="glossy-card-bg">
-                            <img src="assets/bag-4.png" alt="Urban Utility"
-                                onerror="this.src='//via.placeholder.com/600x800?text=Urban'">
+                            <picture>
+                                <source srcset="assets/bag-4.webp" type="image/webp">
+                                <img src="assets/bag-4.jpg" alt="Urban Utility" width="1024" height="1024"
+                                    loading="lazy" decoding="async">
+                            </picture>
                         </div>
                         <div class="glossy-overlay">
                             <h3 class="glossy-card-name">Urban Utility</h3>
@@ -223,10 +278,9 @@
                             <span class="glossy-card-price">€ 550</span>
                         </div>
                         <div class="glossy-card-bottom">
-                            <button class="blob-btn"
-                                onclick="event.stopPropagation(); addToCartItem('4', 'Urban Utility', '€ 550.00', 'assets/bag-4.png')">
+                            <button type="button" class="blob-btn" data-add-to-cart="4">
                                 Add to Cart
-                                <span class="blob-btn__inner">
+                                <span class="blob-btn__inner" aria-hidden="true">
                                     <span class="blob-btn__blobs">
                                         <span class="blob-btn__blob"></span>
                                         <span class="blob-btn__blob"></span>
@@ -236,7 +290,7 @@
                                 </span>
                             </button>
                         </div>
-                    </div>
+                    </article>
                 </div>
             </div>
         </section>
@@ -246,11 +300,10 @@
             <div class="content-wrapper">
                 <h2 class="section-title reveal-on-scroll">Contact</h2>
                 <div class="contact-links reveal-on-scroll">
-                    <a href="mailto:hello@myrstudio.com" class="contact-link"
-                        style="display:block;margin:40px 0;font-size:5vw;text-decoration: underline;">hello@myrstudio.com</a>
+                    <a href="mailto:hello@myr-studio.com" class="contact-link">hello@myr-studio.com</a>
                     <div class="socials">
-                        <a href="#">Instagram</a>
-                        <a href="#">LinkedIn</a>
+                        <a href="contact.html">Instagram</a>
+                        <a href="contact.html">LinkedIn</a>
                     </div>
                 </div>
                 <footer class="minimal-footer">
@@ -261,202 +314,8 @@
 
     </main>
 
-    <script src="lenis.js"></script>
-    <script src="script.js"></script>
-    <script>
-        // Savoir-Faire Canvas Animation
-        // Savoir-Faire Canvas & Scroll Logic
-        (function () {
-            let isSectionLocked = false;
-            let parameters = {
-                size: 40,
-                radius: 1.5,
-                proximity: 125,
-                growth: 40,
-                ease: 0.08
-            };
-
-            class Point {
-                constructor(x, y) {
-                    this.x = x;
-                    this.y = y;
-                }
-            }
-
-            class Circle {
-                constructor(radius, x, y) {
-                    this._radius = radius;
-                    this.radius = radius;
-                    this.growthValue = 0;
-                    this.position = new Point(x, y);
-                }
-
-                draw(context, ease) {
-                    this.radius += ((this._radius + this.growthValue) - (this.radius)) * ease;
-                    context.moveTo(this.position.x, this.position.y);
-                    context.arc(this.position.x, this.position.y, this.radius, 0, 2 * Math.PI);
-                }
-
-                addRadius(value) {
-                    this.growthValue = value;
-                }
-
-                get x() { return this.position.x; }
-                get y() { return this.position.y; }
-            }
-
-            function initSavoirInternal() {
-                const canvas = document.getElementById("savoir-canvas");
-                // Check if canvas exists (might be on another page or not loaded)
-                if (!canvas) return;
-
-                const context = canvas.getContext("2d");
-                let circles = [];
-
-                function build() {
-                    circles = [];
-                    const { size, radius } = parameters;
-                    const columns = Math.ceil(window.innerWidth / size) + 1;
-                    const rows = Math.ceil(window.innerHeight / size) + 1;
-                    const amount = Math.ceil(columns * rows);
-                    for (let i = 0; i < amount; i++) {
-                        const column = i % columns;
-                        const row = ~~(i / columns);
-                        circles.push(new Circle(radius, size * column, size * row));
-                    }
-                }
-
-                function mouseMoveHandler(event) {
-                    if (!isSectionLocked) return;
-
-                    const { proximity, growth } = parameters;
-                    // Adjust mouse coordinates if canvas is fixed/sticky but we scroll?
-                    // "clientX/Y" are viewport relative. 
-                    // Our canvas is fixed/sticky in viewport (top:0, left:0) when locked.
-                    // So clientX/Y map directly to canvas XY.
-
-                    for (let c of circles) {
-                        let distance = Math.sqrt(Math.pow(c.x - event.clientX, 2) + Math.pow(c.y - event.clientY, 2));
-                        let d = map(distance, c._radius, c._radius + proximity, growth, 0);
-                        if (d < 0) d = 0;
-                        c.addRadius(d);
-                    }
-                }
-
-                function animate() {
-                    // Match the background color in CSS, assuming #111
-                    context.fillStyle = "#111111";
-                    context.fillRect(0, 0, window.innerWidth, window.innerHeight);
-
-                    context.save();
-                    context.beginPath();
-                    context.fillStyle = "#ADADAD"; // Effect Color
-
-                    if (!isSectionLocked) {
-                        for (let c of circles) c.addRadius(0);
-                    }
-
-                    for (let circle of circles) {
-                        circle.draw(context, parameters.ease);
-                    }
-                    context.fill();
-                    context.restore();
-                    requestAnimationFrame(animate);
-                }
-
-                function resizeHandler() {
-                    canvas.width = window.innerWidth;
-                    canvas.height = window.innerHeight;
-                    build();
-                }
-
-                window.addEventListener("resize", resizeHandler);
-                window.addEventListener("mousemove", mouseMoveHandler);
-
-                resizeHandler();
-                animate();
-
-                // --- SCROLL LOGIC ---
-                const container = document.getElementById('savoirScrollContainer');
-                if (!container) return;
-
-                const items = [
-                    document.getElementById('item1'),
-                    document.getElementById('item2'),
-                    document.getElementById('item3'),
-                    document.getElementById('item4')
-                ];
-
-                function handleScroll() {
-                    const rect = container.getBoundingClientRect();
-                    const viewportHeight = window.innerHeight;
-
-                    const totalScrollDistance = rect.height - viewportHeight;
-                    const scrolledDistance = -rect.top;
-
-                    let progress = scrolledDistance / totalScrollDistance;
-
-                    if (progress < 0) progress = 0;
-                    if (progress > 1) progress = 1;
-
-                    // Lock Logic:
-                    // Only active when the container's top is <= 0 AND bottom >= viewportHeight
-                    if (rect.top <= 0 && rect.bottom >= viewportHeight) {
-                        isSectionLocked = true;
-                    } else {
-                        isSectionLocked = false;
-                    }
-
-                    let activeIndex = -1;
-                    if (progress < 0.25) activeIndex = 0;
-                    else if (progress < 0.50) activeIndex = 1;
-                    else if (progress < 0.75) activeIndex = 2;
-                    else activeIndex = 3;
-
-                    items.forEach((item, index) => {
-                        if (!item) return;
-                        item.classList.remove('active', 'prev', 'next');
-
-                        if (index === activeIndex) {
-                            item.classList.add('active');
-                        } else if (index === activeIndex - 1) {
-                            item.classList.add('prev');
-                        } else if (index === activeIndex + 1) {
-                            item.classList.add('next');
-                        }
-                    });
-                }
-
-                window.addEventListener('scroll', handleScroll);
-                handleScroll(); // Init
-            }
-
-            // Helpers
-            function normalize(value, min, max) { return (value - min) / (max - min); }
-            function interpolate(value, min, max) { return min + (max - min) * value; }
-            function map(value, min1, max1, min2, max2) { return interpolate(normalize(value, min1, max1), min2, max2); }
-
-            // Init
-            if (document.readyState === 'loading') {
-                document.addEventListener('DOMContentLoaded', initSavoirInternal);
-            } else {
-                initSavoirInternal();
-            }
-        })();
-    </script>
-    <script>
-        // Fallback for missing images
-        document.querySelectorAll('img').forEach(img => {
-            img.onerror = function () {
-                this.style.backgroundColor = '#1a1a1a';
-                this.style.display = 'block';
-                this.src = 'data:image/svg+xml;charset=UTF-8,%3Csvg%20width%3D%22200%22%20height%3D%22200%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20200%20200%22%20preserveAspectRatio%3D%22none%22%3E%3Cdefs%3E%3Cstyle%20type%3D%22text%2Fcss%22%3E%23holder_1%20%7Bfill%3A%23333%3Bfont-family%3AHelvetica%2C%20monospace%3Bfont-size%3A10pt%20%7D%20%3C%2Fstyle%3E%3C%2Fdefs%3E%3Cg%20id%3D%22holder_1%22%3E%3Crect%20width%3D%22200%22%20height%3D%22200%22%20fill%3A%22%23333%22%3E%3C%2Frect%3E%3Cg%3E%3Ctext%20x%3D%2274%22%20y%3D%22104%22%3EImage%3C%2Ftext%3E%3C%2Fg%3E%3C%2Fg%3E%3C%2Fsvg%3E';
-            }
-        });
-    </script>
-
     <!-- SVG Filter for Gooey Effect -->
-    <svg xmlns="http://www.w3.org/2000/svg" version="1.1" style="display: none;">
+    <svg class="svg-filters" xmlns="http://www.w3.org/2000/svg" version="1.1" aria-hidden="true" focusable="false">
         <defs>
             <filter id="goo">
                 <feGaussianBlur in="SourceGraphic" result="blur" stdDeviation="10"></feGaussianBlur>
@@ -467,6 +326,10 @@
         </defs>
     </svg>
 
+    <script src="products.js" defer></script>
+    <script src="lenis.js" defer></script>
+    <script src="script.js" defer></script>
+    <script src="savoir-canvas.js" defer></script>
 </body>
 
 </html>

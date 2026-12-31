@@ -5,124 +5,31 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sustainability - Myr-Studio</title>
-    <link rel="stylesheet" href="style.css">
+    <meta name="description"
+        content="Discover Myr-Studio's commitment to 100% vegetable-tanned leather, plastic-free packaging, and local zero-waste craftsmanship in Rome.">
+    <meta name="theme-color" content="#111111">
+    <link rel="canonical" href="https://andreasurdo.github.io/Myr-Studio/sustainability.html">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Sustainability | Myr-Studio">
+    <meta property="og:description"
+        content="100% vegetable-tanned leather, zero plastic packaging, and local Italian craftsmanship.">
+    <meta property="og:url" content="https://andreasurdo.github.io/Myr-Studio/sustainability.html">
+    <meta property="og:image" content="https://andreasurdo.github.io/Myr-Studio/assets/sustainability-hero.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="preload" as="image" href="assets/sustainability-hero.webp" type="image/webp" fetchpriority="high">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
-    <style>
-        .hero-banner {
-            width: 100%;
-            height: 60vh;
-            position: relative;
-            overflow: hidden;
-            margin-bottom: 80px;
-        }
-
-        .hero-banner img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            opacity: 0.7;
-        }
-
-        .hero-banner-overlay {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            padding: 60px 40px;
-            background: linear-gradient(transparent, #111);
-        }
-
-        .hero-banner-title {
-            font-size: 5rem;
-            font-weight: 300;
-            text-transform: uppercase;
-            line-height: 1;
-        }
-
-        .stat-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 40px;
-            margin: 80px 0;
-            text-align: center;
-        }
-
-        .stat-item {
-            padding: 40px;
-            border: 1px solid #333;
-            border-radius: 8px;
-        }
-
-        .stat-number {
-            font-size: 4rem;
-            font-weight: 300;
-            color: #adadad;
-            display: block;
-            margin-bottom: 10px;
-        }
-
-        .stat-label {
-            font-size: 0.9rem;
-            text-transform: uppercase;
-            letter-spacing: 2px;
-            color: #666;
-        }
-
-        /* Mobile responsive styles */
-        @media (max-width: 768px) {
-            .stat-grid {
-                grid-template-columns: 1fr;
-                gap: 20px;
-                margin: 40px 0;
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <noscript>
+        <style>
+            .load-item, .reveal-on-scroll, .scrub-slide-up {
+                opacity: 1 !important;
+                transform: none !important;
             }
-
-            .stat-item {
-                padding: 25px;
-            }
-
-            .stat-number {
-                font-size: 2.5rem;
-            }
-
-            .hero-banner {
-                height: 40vh;
-                margin-bottom: 40px;
-            }
-
-            .hero-banner-overlay {
-                padding: 30px 20px;
-            }
-
-            .hero-banner-title {
-                font-size: 2.5rem;
-            }
-
-            /* Force text-grid to single column */
-            .text-grid {
-                display: block !important;
-            }
-
-            .text-section {
-                margin-bottom: 40px;
-            }
-
-            .text-section h2 {
-                font-size: 1.5rem;
-            }
-
-            .text-section p {
-                font-size: 1rem;
-            }
-
-            /* Page content mobile adjustments */
-            .page-content {
-                padding: 20px !important;
-                padding-top: 0 !important;
-            }
-        }
-    </style>
+        </style>
+    </noscript>
 </head>
 
 <body class="is-loading dark-theme">
@@ -133,17 +40,14 @@
 
         <div class="header-right load-item">
             <div class="menu-container">
-                <div class="menu-trigger" id="menu-trigger">
-                    <span class="line line-1"></span>
-                    <span class="line line-2"></span>
-                </div>
+                <button type="button" class="menu-trigger" id="menu-trigger" aria-label="Open menu"
+                    aria-expanded="false" aria-controls="menu-dropdown">
+                    <span class="line line-1" aria-hidden="true"></span>
+                    <span class="line line-2" aria-hidden="true"></span>
+                </button>
 
                 <!-- Menu Popover -->
-                <nav class="menu-dropdown" id="menu-dropdown">
-                    <div class="menu-close-btn" id="menu-close-btn">
-                        <span class="close-line"></span>
-                        <span class="close-line"></span>
-                    </div>
+                <nav class="menu-dropdown" id="menu-dropdown" aria-label="Primary navigation" aria-hidden="true">
                     <ul class="nav-links">
                         <li><a href="index.html" class="menu-link">Home</a></li>
                         <li><a href="index.html#work" class="menu-link">Work</a></li>
@@ -160,14 +64,18 @@
 
     <!-- Hero Banner -->
     <div class="hero-banner">
-        <img src="assets/sustainability-hero.png" alt="Sustainability">
+        <picture>
+            <source srcset="assets/sustainability-hero.webp" type="image/webp">
+            <img src="assets/sustainability-hero.jpg" alt="Abstract organic glass forms representing sustainability"
+                width="1024" height="1024" fetchpriority="high" decoding="async">
+        </picture>
         <div class="hero-banner-overlay">
             <h1 class="hero-banner-title">Sustainability</h1>
         </div>
     </div>
 
     <!-- Main Content -->
-    <main class="page-content" style="padding-top: 0;">
+    <main class="page-content sustainability-content">
 
         <!-- Stats Section -->
         <div class="stat-grid reveal-on-scroll">
@@ -192,7 +100,7 @@
                 <p>We believe that true luxury lies in longevity. Myr-Studio bags are designed to age with you,
                     acquiring character rather than obsolescence. We reject the cycle of fast fashion in favor of slow,
                     deliberate creation.</p>
-                <p style="margin-top: 20px; color: #888;">Each piece is built to last generations, not seasons. This is
+                <p class="text-section-note">Each piece is built to last generations, not seasons. This is
                     our commitment to you and to the planet.</p>
             </section>
 
@@ -201,7 +109,7 @@
                 <p>Our materials are sourced with an unwavering commitment to quality and ethics. We use
                     vegetable-tanned leathers that minimize chemical impact and recycled fabrics where performance meets
                     our aesthetic standards.</p>
-                <p style="margin-top: 20px; color: #888;">Every supplier is vetted. Every hide is traceable.
+                <p class="text-section-note">Every supplier is vetted. Every hide is traceable.
                     Transparency is non-negotiable.</p>
             </section>
 
@@ -210,17 +118,15 @@
                 <p>Every piece is handcrafted in Italy by artisans who are paid fairly and treated with dignity. By
                     keeping our production local, we reduce our carbon footprint and ensure meticulous oversight of
                     every detail.</p>
-                <p style="margin-top: 20px; color: #888;">Our atelier in Rome operates with a zero-waste philosophy.
-                    Waste
-                    leather is repurposed into small goods and accessories.</p>
+                <p class="text-section-note">Our atelier in Rome operates with a zero-waste philosophy.
+                    Waste leather is repurposed into small goods and accessories.</p>
             </section>
         </div>
 
         <!-- Closing Statement -->
-        <div class="reveal-on-scroll"
-            style="text-align: center; margin: 100px 0 60px 0; max-width: 700px; margin-left: auto; margin-right: auto;">
-            <h2 style="font-size: 2rem; font-weight: 300; color: #adadad; margin-bottom: 30px;">Our Promise</h2>
-            <p style="font-size: 1.3rem; line-height: 1.8; color: #ccc;">We are not perfect, but we are committed.
+        <div class="reveal-on-scroll sustainability-promise">
+            <h2>Our Promise</h2>
+            <p>We are not perfect, but we are committed.
                 Sustainability is a journey, not a destination. We continuously audit our practices, seek better
                 alternatives, and hold ourselves accountable.</p>
         </div>
@@ -228,50 +134,56 @@
     </main>
 
     <!-- Footer -->
-    <footer class="minimal-footer"
-        style="padding: 40px; text-align: center; background: #111; color: #666; border-top: 1px solid #222;">
+    <footer class="minimal-footer minimal-footer--dark">
         <p>&copy; 2024 Myr-Studio. All rights reserved.</p>
     </footer>
 
-    <script src="script.js"></script>
-    <script>
-        // Count-up animation for stats
-        function animateCountUp() {
-            const stats = document.querySelectorAll('.stat-number[data-target]');
+    <script src="lenis.js" defer></script>
+    <script src="script.js" defer></script>
+    <script defer>
+        (function () {
+            function animateCountUp() {
+                const stats = document.querySelectorAll('.stat-number[data-target]');
+                if (!stats.length) return;
+                const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-            const observer = new IntersectionObserver((entries) => {
-                entries.forEach(entry => {
-                    if (entry.isIntersecting) {
+                if (prefersReducedMotion || !('IntersectionObserver' in window)) {
+                    stats.forEach((el) => {
+                        el.textContent = `${el.dataset.target}${el.dataset.suffix || ''}`;
+                    });
+                    return;
+                }
+
+                const observer = new IntersectionObserver((entries) => {
+                    entries.forEach((entry) => {
+                        if (!entry.isIntersecting) return;
                         const el = entry.target;
-                        const target = parseInt(el.dataset.target);
+                        const target = parseInt(el.dataset.target, 10) || 0;
                         const suffix = el.dataset.suffix || '';
-                        const duration = 2000; // ms
-                        const steps = 60;
-                        const stepTime = duration / steps;
-                        let current = 0;
+                        const duration = 1600;
+                        const start = performance.now();
 
-                        const timer = setInterval(() => {
-                            current += target / steps;
-                            if (current >= target) {
-                                current = target;
-                                clearInterval(timer);
-                            }
-                            el.textContent = Math.floor(current) + suffix;
-                        }, stepTime);
+                        function frame(now) {
+                            const t = Math.min(1, (now - start) / duration);
+                            const eased = 1 - Math.pow(1 - t, 3);
+                            el.textContent = `${Math.round(target * eased)}${suffix}`;
+                            if (t < 1) requestAnimationFrame(frame);
+                        }
 
+                        requestAnimationFrame(frame);
                         observer.unobserve(el);
-                    }
-                });
-            }, { threshold: 0.5 });
+                    });
+                }, { threshold: 0.5 });
 
-            stats.forEach(stat => observer.observe(stat));
-        }
+                stats.forEach((stat) => observer.observe(stat));
+            }
 
-        if (document.readyState === 'loading') {
-            document.addEventListener('DOMContentLoaded', animateCountUp);
-        } else {
-            animateCountUp();
-        }
+            if (document.readyState === 'loading') {
+                document.addEventListener('DOMContentLoaded', animateCountUp);
+            } else {
+                animateCountUp();
+            }
+        })();
     </script>
 </body>
 
